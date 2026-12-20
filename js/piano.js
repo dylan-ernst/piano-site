@@ -90,6 +90,11 @@ document.addEventListener('DOMContentLoaded', function() {
         revealElements.forEach(el => el.classList.add('revealed'));
     }
 
+    // Smooth wheel scrolling (Lenis). Skipped for reduced motion, and if the
+    // CDN script fails to load the page simply scrolls natively.
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const lenis = (window.Lenis && !reduceMotion) ? new window.Lenis({ autoRaf: true }) : null;
+
     // Smooth scroll for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
@@ -102,10 +107,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 const extra = parseInt(target.dataset.scrollOffset, 10) || 0;
                 const targetPosition = target.offsetTop - navHeight + 48 + extra;
 
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
+                if (lenis) {
+                    lenis.scrollTo(targetPosition);
+                } else {
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
             }
         });
     });

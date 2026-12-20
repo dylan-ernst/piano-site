@@ -392,7 +392,7 @@
     </section>
 
     <!-- Success Modal -->
-    <div class="modal-overlay" id="success-modal" aria-hidden="true">
+    <div class="modal-overlay" data-lenis-prevent id="success-modal" aria-hidden="true">
         <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="success-modal-title">
             <button class="modal-close" id="success-modal-close" aria-label="Close success message">
                 <span>&times;</span>
@@ -406,7 +406,7 @@
     </div>
 
     <!-- Review Modal -->
-    <div class="modal-overlay" id="review-modal" aria-hidden="true">
+    <div class="modal-overlay" data-lenis-prevent id="review-modal" aria-hidden="true">
         <div class="modal-content modal-form" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
             <button class="modal-close" id="review-modal-close" aria-label="Close review form">
                 <span>&times;</span>
@@ -461,7 +461,7 @@
     </div>
 
     <!-- Review Success Modal -->
-    <div class="modal-overlay" id="review-success-modal" aria-hidden="true">
+    <div class="modal-overlay" data-lenis-prevent id="review-success-modal" aria-hidden="true">
         <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="review-success-modal-title">
             <button class="modal-close" id="review-success-modal-close" aria-label="Close success message">
                 <span>&times;</span>
@@ -500,6 +500,7 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
     <script src="js/piano.js"></script>
     <script src="js/reviews.js"></script>
     <script src="js/motion.js"></script>

@@ -33,6 +33,21 @@ html {
     scroll-padding-top: 32px;
 }
 
+/* Lenis drives the scroll itself; native smooth scrolling would fight it */
+html.lenis {
+    scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+
+/* Modals scroll natively and don't chain into the page behind them */
+.lenis [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
 /* Directional reveals and the gold frame extend past the viewport edge;
    clip (not hidden) keeps position:sticky working */
 html, body {
