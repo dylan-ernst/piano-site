@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; form-action 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; frame-src https://www.youtube-nocookie.com; form-action 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Senior Recital | Dylan Ernst</title>
-    <meta name="description" content="Dylan Ernst's senior piano recital, Sunday, October 11, 2026, at Chapman University. Read the program and notes.">
+    <meta name="description" content="Dylan Ernst's senior piano recital, Sunday, October 11, 2026, at Chapman University. Watch the recording and read the program notes.">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -79,6 +79,8 @@
                     <span class="cover-open-arrow" aria-hidden="true">&rarr;</span>
                 </button>
 
+                <a class="cover-watch" href="https://youtu.be/6CIDs69rWPY?t=1440" target="_blank" rel="noopener">Watch the Recital <span aria-hidden="true">&nearr;</span></a>
+
                 <button class="cover-about" id="open-bio-cover">About the Performer <span aria-hidden="true">&rarr;</span></button>
             </div>
         </div>
@@ -92,6 +94,15 @@
             <h1 class="program-title">Senior Recital</h1>
             <p class="program-performer">Dylan Ernst, piano</p>
         </header>
+
+        <!-- Recording: starts at 24:00 (1440 seconds) in both the player and the links -->
+        <section class="recording" aria-label="Recital recording" data-reveal>
+            <p class="program-eyebrow">Watch the Recital</p>
+            <div class="recording-frame">
+                <iframe src="https://www.youtube-nocookie.com/embed/6CIDs69rWPY?start=1440&amp;rel=0" title="Dylan Ernst Senior Recital video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+            </div>
+            <a class="recording-link" href="https://youtu.be/6CIDs69rWPY?t=1440" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">&nearr;</span></a>
+        </section>
 
         <section class="half" id="anchor-first-half" aria-label="First half">
 
