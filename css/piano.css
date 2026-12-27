@@ -532,6 +532,10 @@ section {
     line-height: 1.4;
 }
 
+.about-highlights a {
+    color: var(--gold);
+}
+
 .about-highlights i {
     color: var(--gold);
     font-size: 0.9rem;

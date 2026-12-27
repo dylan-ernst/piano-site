@@ -123,6 +123,7 @@ html:not(.unlocked) .cover-open {
     display: none;
 }
 
+html.unlocked .countdown,
 html.unlocked .cover-link {
     display: none;
 }
